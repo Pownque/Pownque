@@ -1,8 +1,10 @@
-## Hi — I'm Pownque
+## Hi — I'm Seth Luksik (Pownque)
 
-IT support → AI-assisted development. I build local-first tools with
-golden-set evals, phase-gated plans, and zero-dependency UIs — and I keep
-the decision log as part of the artifact.
+IT support → AI-assisted development, Pittsburgh / remote. I build
+local-first tools with golden-set evals, phase-gated plans, and
+zero-dependency UIs — and I keep the decision log as part of the artifact.
+
+**Open to:** remote IT support / service-desk roles, or hybrid Pittsburgh.
 
 **Portfolio:** https://pownque.github.io
 
